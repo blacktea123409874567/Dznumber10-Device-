@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Dznumber10(device)/1.0.0": {
+        "runtime": {
+          "Dznumber10(device).dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Dznumber10(device)/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
